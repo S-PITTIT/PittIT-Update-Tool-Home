@@ -15,7 +15,7 @@ Kostenlos für die private Nutzung · Windows 10/11 (64 Bit) · © 2026 Stephan 
 ## Funktionen
 
 - **Windows-Updates, Treiber, BIOS/Firmware** direkt von Microsoft Update, inklusive optionaler Treiber
-- **Microsoft-Store-Apps** werden mit aktualisiert (Fotos, Rechner, Terminal und Programme von Drittanbietern aus dem Store)
+- **Microsoft-Store-Apps (optional):** Aktualisierung der Store-Apps anstoßen (Fotos, Rechner, Terminal und Programme von Drittanbietern aus dem Store)
 - **Fester Wochenplan:** Download mittwochs, Installation freitags. Ist der PC aus, wird beim nächsten Start nachgeholt.
 - **Hinweise im Infobereich:** „Updates werden am Freitag um 12:00 Uhr installiert“, danach Neustart-Hinweis mit „Jetzt“ / „Später“
 - **Knopf „Jetzt aktualisieren“** im Infobereich, der auch ohne Administratorrechte funktioniert
