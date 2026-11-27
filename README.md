@@ -15,6 +15,7 @@ Kostenlos für die private Nutzung · Windows 10/11 (64 Bit) · © 2026 Stephan 
 ## Funktionen
 
 - **Windows-Updates, Treiber, BIOS/Firmware** direkt von Microsoft Update, inklusive optionaler Treiber
+- **Microsoft-Store-Apps** werden mit aktualisiert (Fotos, Rechner, Terminal und Programme von Drittanbietern aus dem Store)
 - **Fester Wochenplan:** Download mittwochs, Installation freitags. Ist der PC aus, wird beim nächsten Start nachgeholt.
 - **Hinweise im Infobereich:** „Updates werden am Freitag um 12:00 Uhr installiert“, danach Neustart-Hinweis mit „Jetzt“ / „Später“
 - **Knopf „Jetzt aktualisieren“** im Infobereich, der auch ohne Administratorrechte funktioniert
@@ -43,7 +44,7 @@ Kostenlos für die private Nutzung · Windows 10/11 (64 Bit) · © 2026 Stephan 
 | **Startmenü → Updates – Status und Jetzt aktualisieren** | Statusfenster mit offenen Updates und Knopf „Jetzt aktualisieren“ |
 | **Symbol im Infobereich** | Doppelklick = Status · Rechtsklick = Jetzt aktualisieren / Neu starten / Hilfe |
 
-Einstellungen wie Wochentage, Uhrzeiten, Treiber, BIOS und Programme finden Sie in der Administration unter **Einstellungen**.
+Einstellungen wie Wochentage, Uhrzeiten, Treiber, BIOS, Store-Apps und Programme finden Sie in der Administration unter **Einstellungen**.
 
 ## Updates des Programms selbst
 
@@ -61,7 +62,7 @@ Neue Programmversionen werden erst nach 2 Tagen installiert, als Puffer gegen fe
 
 ## Datenschutz
 
-- Das Programm verbindet sich nur mit **Microsoft Update**, der **GitHub-API** (Suche nach neuen Programmversionen)
+- Das Programm verbindet sich nur mit **Microsoft Update**, dem **Microsoft Store**, der **GitHub-API** (Suche nach neuen Programmversionen)
   und, wenn eingeschaltet, mit den **winget-Quellen**.
 - Es sendet **keine Daten** über Ihren PC an PittIT oder an Dritte. Es gibt keine Telemetrie und keinen Mailversand.
 - Protokolle bleiben auf Ihrem PC: `C:\ProgramData\PittIT\UpdateTool\Logs`
