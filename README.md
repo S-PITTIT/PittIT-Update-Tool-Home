@@ -94,6 +94,11 @@ Bitte die Version (Administration → Info) und, wenn möglich, die Protokolldat
 
 ## Lizenz und Hinweise
 
-Kostenlos nutzbar unter der [MIT-Lizenz](LICENSE). Drittanbieter-Komponenten und Markenhinweise: [NOTICE.md](NOTICE.md).
+Kostenlos nutzbar unter der [MIT-Lizenz](LICENSE). Drittanbieter-Komponenten und Markenhinweise: [NOTICE.md](NOTICE.md),
+vollständige Lizenztexte: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) – beides ist auch im installierten Programm enthalten
+(Administration → Info → „Hinweise zu Drittanbieter-Komponenten anzeigen“).
+
+Hinweis zum Quellcode: Die von GitHub automatisch angebotenen Archive „Source code (zip/tar.gz)“ enthalten nur den Inhalt dieses
+Veröffentlichungs-Repositorys (Dokumentation und Lizenzen), nicht den Programmquellcode.
 Microsoft und Windows sind Marken der Microsoft Corporation. Dieses Projekt steht in keiner Verbindung zu Microsoft.
 Die Nutzung erfolgt auf eigene Verantwortung. Legen Sie vor BIOS-Updates und großen Änderungen eine Sicherung Ihrer Daten an.
