@@ -21,6 +21,7 @@ Kostenlos für die private Nutzung · Windows 10/11 (64 Bit) · © 2026 Stephan 
 - **Knopf „Jetzt aktualisieren“** im Infobereich, der auch ohne Administratorrechte funktioniert
 - **Treiber-Rollback:** Macht ein neuer Treiber Probleme (Gerät fällt aus, Bluescreen), wird er automatisch entfernt und gesperrt
 - **BIOS nur am Netzteil**, BitLocker wird dafür automatisch für einen Neustart ausgesetzt
+- **Office-Update auf Knopfdruck:** Ist Microsoft 365 installiert, erscheint „Office jetzt aktualisieren“ – stößt das Office-Update direkt bei Microsoft an
 - **Programme aktualisieren (optional):** alle Programme, die winget kennt, mit Ausnahmeliste
 - **Aktualisiert sich selbst:** sucht einmal pro Woche hier nach einer neuen Version
 - **Hilfe direkt im Programm** (F1)
