@@ -20,7 +20,7 @@ Kostenlos für die private Nutzung · Windows 10/11 (64 Bit) · © 2026 Stephan 
 - **Hinweise im Infobereich:** „Updates werden am Freitag um 12:00 Uhr installiert“, danach Neustart-Hinweis mit „Jetzt“ / „Später“
 - **Knopf „Jetzt aktualisieren“** im Infobereich, der auch ohne Administratorrechte funktioniert
 - **Treiber-Rollback:** Macht ein neuer Treiber Probleme (Gerät fällt aus, Bluescreen), wird er automatisch entfernt und gesperrt
-- **BIOS nur am Netzteil**, BitLocker wird dafür automatisch für einen Neustart ausgesetzt
+- **BIOS nur am Netzteil.** Mit BitLocker wird der Schutz vor BIOS-Updates und vor Update-Neustarts durch das Programm für einige Neustarts ausgesetzt (keine PIN-Abfrage, abschaltbar). Danach schaltet das Programm ihn automatisch wieder ein.
 - **Office-Update auf Knopfdruck:** Ist Microsoft 365 installiert, erscheint „Office jetzt aktualisieren“ – stößt das Office-Update direkt bei Microsoft an
 - **Programme aktualisieren (optional):** alle Programme, die winget kennt, mit Ausnahmeliste
 - **Aktualisiert sich selbst:** sucht einmal pro Woche hier nach einer neuen Version
